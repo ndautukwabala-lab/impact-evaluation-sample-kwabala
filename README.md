@@ -1,5 +1,7 @@
 # Cluster-Randomized Impact Evaluation | Reproducible Python Sample
 
+**[Open the interactive dashboard](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/impact-evaluation/)** · A live browser demo.
+
 **Kwabala Ndautu** · Research code sample originally prepared for a World Bank DECDI Research Assistant application. Independent demonstration; no World Bank affiliation or real household records.
 
 **Question:** Can a cluster-randomized analysis recover the direction and approximate magnitude of a known simulated income effect, while making the sample and inference auditable?
